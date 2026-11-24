@@ -1,5 +1,5 @@
 # Himalayan Carbon Labs
-#Hacktoberfest
+
 
 A satellite-based MRV dashboard designed to help Uttarakhand's farmers and Van Panchayats. 
 
